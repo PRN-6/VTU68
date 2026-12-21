@@ -1,0 +1,80 @@
+{
+  "success": true,
+  "code": "DATA_FOUND",
+  "message": "Data retrieved successfully",
+  "data": {
+    "id": 21783,
+    "title": "Digital Marketing & SEO Intern",
+    "slug": "12902-digital-marketing-seo-intern",
+    "type": "Free",
+    "fee": null,
+    "stipend": null,
+    "duration": "3 month",
+    "total_positions": null,
+    "deadline": "2026-12-31",
+    "description": "Run SEO, LinkedIn content and lead research for a growing software company serving India, the US, UK and UAE, remotely.",
+    "content": "<p>COPG Global (copgglobal.com) is a Bengaluru software company that builds custom web apps, CRM/ERP systems, SaaS products and AI automation for businesses in India, the US, UK and UAE.</p><p>As a Digital Marketing &amp; SEO Intern you will help us grow our brand and find new clients.</p><p>What you will do:</p><ul><li>Keyword research and on-page SEO for copgglobal.com using Google Search Console and analytics tools</li><li>Write and schedule LinkedIn and blog content about software, AI and business automation</li><li>Research potential clients and partners (business owners, accountants) in target markets</li><li>Track campaign results and report what works</li></ul><p>Who should apply:</p><ul><li>VTU students (any branch) interested in marketing, content or business development</li><li>Good written English; basic knowledge of SEO or social media is a plus</li><li>Comfortable with Google Sheets/Docs and learning new tools</li><li>Able to commit 15-20 hours a week for 3 months</li></ul><p>What you get:</p><ul><li>Real marketing work with measurable results for your portfolio</li><li>Mentorship from the founding team</li><li>Internship certificate and letter of recommendation for strong performers</li><li>Performance-based stipend for outstanding interns</li><li>Top performers may receive a full-time offer</li></ul><p>Mode: Remote (online), 3 months.</p>",
+    "work_mode": "Remote",
+    "is_job_offer": true,
+    "job_offer_package": "240000",
+    "address": null,
+    "pincode": null,
+    "image": "https://vtuadmin.internyet.in/storage/uploads/internship/featured_1797540543.png",
+    "is_closed_or_removed": false,
+    "country": null,
+    "state": null,
+    "city": null,
+    "company": {
+      "name": "COPG Global",
+      "slug": "copg-global",
+      "website_url": "https://copgglobal.com",
+      "year_established": 2024,
+      "logo": "https://vtuadmin.internyet.in/storage/uploads/company/12902/logo_1796161320.png",
+      "is_application_enabled": true,
+      "is_under_scrutiny": false,
+      "status": {
+        "value": 2,
+        "label": "Published",
+        "color": "#27AE60"
+      },
+      "address": "No. 231, RRL Nilaya, Jayarama Layout, Bannerghatta, Bengaluru, Karnataka",
+      "pincode": 560083,
+      "city": "Bengaluru Urban",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "apply_locations": [
+      {
+        "id": 0,
+        "name": "Head Office",
+        "is_head_office": true,
+        "address": "No. 231, RRL Nilaya, Jayarama Layout, Bannerghatta, Bengaluru, Karnataka",
+        "city": "Bengaluru Urban",
+        "state": "Karnataka",
+        "pincode": "560083",
+        "google_map_url": "https://www.google.com/maps/place/Jairam+Layout,+Laxmipura,+Karnataka+560083/@12.8131067,77.5887264,17z"
+      }
+    ],
+    "skills": [
+      "SEO",
+      "Digital Marketing",
+      "Social Media Marketing",
+      "Content Writing",
+      "Google Analytics"
+    ],
+    "tags": [
+      "Business",
+      "Digital marketing",
+      "Content Writing"
+    ],
+    "categories": [
+      "Software"
+    ],
+    "is_application_enabled": true
+  },
+  "errors": [],
+  "meta": {
+    "version": "v2",
+    "server_time": "2026-12-21T13:59:18+00:00"
+  }
+}

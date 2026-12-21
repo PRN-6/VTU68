@@ -1,0 +1,87 @@
+{
+  "success": true,
+  "code": "DATA_FOUND",
+  "message": "Data retrieved successfully",
+  "data": {
+    "id": 9671,
+    "title": "Junior Software developer",
+    "slug": "332-junior-software-developer",
+    "type": "Paid",
+    "fee": "2999.00",
+    "stipend": null,
+    "duration": "4",
+    "total_positions": null,
+    "deadline": "2026-12-31",
+    "description": "Upon completion, students will have reliably demonstrated their ability to design and develop robust web applications using React JS, write efficient and effective code in Python, and understand core principles of cybersecurity to protect digital assets. They will also have gained the practical experience needed to tackle real-world challenges through hands-on expertise and mini projects. This program aims to foster a deep understanding of these critical areas, ensuring that participants are well-prepared to embark on successful careers as Junior software developers.",
+    "content": "<p>Analyse and manipulate data sets using Python libraries such as Pandas and NumPy under various conditions. Design and develop user-friendly Android applications using Kotlin, focusing on functional and aesthetic aspects. Compare and contrast different Python libraries and their applications in data science projects. Identify and solve common problems in data science workflows using Python, ensuring data integrity and accuracy. Plan and execute a full-stack development project using React, from initial design to deployment. Visualise data effectively using Python libraries such as Matplotlib and Seaborn in diverse scenarios. Construct and test scalable web applications using React, ensuring robust front-end functionality. Experiment with advanced data visualisation techniques in Python to uncover insights from complex data sets. Work on mini project and understand how to apply theoretical knowledge into the practical world to get hands on exposure</p>\r\n<p>This internship is integrated with the following features<br />1. Video lessons<br />2. Hands on project<br />3. Quizzes<br />4. Case studies<br />5. Assignments <br />6. Report making assistance.</p>",
+    "work_mode": "Remote",
+    "is_job_offer": false,
+    "job_offer_package": null,
+    "address": null,
+    "pincode": null,
+    "image": "https://vtuadmin.internyet.in/storage/uploads/internship/9671/featured_1767353221.png",
+    "is_closed_or_removed": false,
+    "country": null,
+    "state": null,
+    "city": null,
+    "company": {
+      "name": "Edutainer",
+      "slug": "edutainer",
+      "website_url": "https://www.edutainer.in/",
+      "year_established": 2009,
+      "logo": "https://vtuadmin.internyet.in/storage/uploads/company/332/logo_1796278230.png",
+      "is_application_enabled": true,
+      "is_under_scrutiny": false,
+      "status": {
+        "value": 2,
+        "label": "Published",
+        "color": "#27AE60"
+      },
+      "address": "1st Floor, 110, 7th Cross Rd, Dollar Layout, BTM Layout 2nd Stage, Bilekahalli, Bengaluru, Karnataka, 9901582101, 9740224448, 9901532101",
+      "pincode": 560076,
+      "city": "Bengaluru Urban",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "apply_locations": [
+      {
+        "id": 0,
+        "name": "Head Office",
+        "is_head_office": true,
+        "address": "1st Floor, 110, 7th Cross Rd, Dollar Layout, BTM Layout 2nd Stage, Bilekahalli, Bengaluru, Karnataka, 9901582101, 9740224448, 9901532101",
+        "city": "Bengaluru Urban",
+        "state": "Karnataka",
+        "pincode": "560076",
+        "google_map_url": "https://www.google.com/maps/place/Edutainer/@12.9107832,77.5963265,15z/data=!4m6!3m5!1s0x3bae15ef6f6a196b:0xe51df8654f6bff1f!8m2!3d12.9055706!4d77.6029215!16s%2Fg%2F11wx_yg5sk?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+      }
+    ],
+    "skills": [
+      "C++",
+      "AWS",
+      "Azure",
+      "Data visualization",
+      "CSS",
+      "Angular",
+      "Android Studio"
+    ],
+    "tags": [],
+    "categories": [
+      "Data Science",
+      "Software",
+      "Electronics",
+      "Mechanical",
+      "Civil",
+      "Electrical",
+      "Robotics",
+      "CAD",
+      "AI",
+      "Cybersecurity"
+    ],
+    "is_application_enabled": true
+  },
+  "errors": [],
+  "meta": {
+    "version": "v2",
+    "server_time": "2026-12-21T13:59:19+00:00"
+  }
+}

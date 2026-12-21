@@ -1,0 +1,81 @@
+{
+  "success": true,
+  "code": "DATA_FOUND",
+  "message": "Data retrieved successfully",
+  "data": {
+    "id": 21781,
+    "title": "Full-Stack Web Development Intern",
+    "slug": "12902-full-stack-web-development-intern",
+    "type": "Free",
+    "fee": null,
+    "stipend": null,
+    "duration": "3 month",
+    "total_positions": null,
+    "deadline": "2026-12-31",
+    "description": "Build real web apps and dashboards with Next.js, React and Node.js on live client projects, remotely.",
+    "content": "<p>COPG Global (copgglobal.com) is a Bengaluru software company that builds custom web apps, CRM/ERP systems, SaaS products and AI automation for businesses in India, the US, UK and UAE.</p><p>As a Full-Stack Web Development Intern you will work on live projects with our senior engineers.</p><p>What you will do:</p><ul><li>Build pages and features in Next.js / React and TypeScript</li><li>Write APIs and backend logic in Node.js with SQL/NoSQL databases</li><li>Turn designs into responsive, fast interfaces</li><li>Fix bugs, write clean code and use Git/GitHub in a team workflow</li><li>Join code reviews and weekly check-ins</li></ul><p>Who should apply:</p><ul><li>VTU students (any branch) with basics of HTML, CSS and JavaScript</li><li>Some React or Node.js experience (college or personal projects) is a plus</li><li>Able to commit 15-20 hours a week for 3 months</li></ul><p>What you get:</p><ul><li>Real client work for your portfolio, mentorship from senior engineers</li><li>Internship certificate and letter of recommendation for strong performers</li><li>Performance-based stipend for outstanding interns</li><li>Top performers may receive a full-time offer</li></ul><p>Mode: Remote (online), 3 months.</p>",
+    "work_mode": "Remote",
+    "is_job_offer": true,
+    "job_offer_package": "240000",
+    "address": null,
+    "pincode": null,
+    "image": "https://vtuadmin.internyet.in/storage/uploads/internship/featured_1797540368.png",
+    "is_closed_or_removed": false,
+    "country": null,
+    "state": null,
+    "city": null,
+    "company": {
+      "name": "COPG Global",
+      "slug": "copg-global",
+      "website_url": "https://copgglobal.com",
+      "year_established": 2024,
+      "logo": "https://vtuadmin.internyet.in/storage/uploads/company/12902/logo_1796161320.png",
+      "is_application_enabled": true,
+      "is_under_scrutiny": false,
+      "status": {
+        "value": 2,
+        "label": "Published",
+        "color": "#27AE60"
+      },
+      "address": "No. 231, RRL Nilaya, Jayarama Layout, Bannerghatta, Bengaluru, Karnataka",
+      "pincode": 560083,
+      "city": "Bengaluru Urban",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "apply_locations": [
+      {
+        "id": 0,
+        "name": "Head Office",
+        "is_head_office": true,
+        "address": "No. 231, RRL Nilaya, Jayarama Layout, Bannerghatta, Bengaluru, Karnataka",
+        "city": "Bengaluru Urban",
+        "state": "Karnataka",
+        "pincode": "560083",
+        "google_map_url": "https://www.google.com/maps/place/Jairam+Layout,+Laxmipura,+Karnataka+560083/@12.8131067,77.5887264,17z"
+      }
+    ],
+    "skills": [
+      "React.js",
+      "HTML",
+      "CSS",
+      "Node.js",
+      "TypeScript",
+      "Next.js"
+    ],
+    "tags": [
+      "Backend Development",
+      "Web Development",
+      "Full Stack Development"
+    ],
+    "categories": [
+      "Software"
+    ],
+    "is_application_enabled": true
+  },
+  "errors": [],
+  "meta": {
+    "version": "v2",
+    "server_time": "2026-12-21T13:59:17+00:00"
+  }
+}

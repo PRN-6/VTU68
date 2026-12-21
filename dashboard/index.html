@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <title>VTU68 — VTU Internship Monitor</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-name">VTU68</span>
+          <span class="brand-sub">vtu.internyet.in · GitHub Actions + JSON</span>
+        </div>
+        <div class="topbar-right">
+          <span id="status-pill" class="pill pill-muted">Loading</span>
+          <span id="last-scan-meta" class="meta-mono">—</span>
+          <a
+            href="https://vtu.internyet.in/internships"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-link"
+          >Open Portal</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="error-banner" class="banner banner-error hidden"></section>
+
+      <section class="kpi-strip" aria-label="Monitoring summary">
+        <div class="kpi">
+          <div class="kpi-label">Total Discovered</div>
+          <div id="kpi-total" class="kpi-value">—</div>
+          <div id="kpi-expired" class="kpi-sub">—</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Active Free + Remote</div>
+          <div id="kpi-active" class="kpi-value">—</div>
+          <div class="kpi-sub">non-expired listings</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Matching IT Roles</div>
+          <div id="kpi-matching" class="kpi-value">—</div>
+          <div id="kpi-matching-sub" class="kpi-sub">—</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">New Since Baseline</div>
+          <div id="kpi-new" class="kpi-value">—</div>
+          <div class="kpi-sub">tracked post-baseline</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Alerts Sent</div>
+          <div id="kpi-sent" class="kpi-value">—</div>
+          <div id="kpi-alerts-sub" class="kpi-sub">—</div>
+        </div>
+      </section>
+
+      <div class="tabs-bar">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-view="internships">Internships</button>
+          <button class="tab" data-view="scans">Scan History</button>
+          <button class="tab" data-view="errors">Error Log</button>
+        </div>
+        <span class="meta-mono" id="generated-meta"></span>
+      </div>
+
+      <section id="view-internships">
+        <div class="controls">
+          <div class="filter-pills" id="filter-pills">
+            <button class="filter-btn active" data-filter="matching">Matching</button>
+            <button class="filter-btn" data-filter="open">Open Only</button>
+            <button class="filter-btn" data-filter="scrutiny">Under Scrutiny</button>
+            <button class="filter-btn" data-filter="new">New</button>
+            <button class="filter-btn" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="rejected">Rejected</button>
+          </div>
+          <div class="control-inputs">
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Search role, company, skill..."
+              autocomplete="off"
+            />
+            <label class="min-score-label">
+              Min %
+              <input id="min-score" type="number" min="0" max="100" step="5" value="0" />
+            </label>
+            <select id="sort-select">
+              <option value="score">Sort: Match Score</option>
+              <option value="deadline">Sort: Earliest Deadline</option>
+              <option value="newest">Sort: Newest ID</option>
+              <option value="company">Sort: Company A–Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Role &amp; Company</th>
+                  <th>Duration</th>
+                  <th>Deadline</th>
+                  <th>Match</th>
+                  <th>App Status</th>
+                  <th class="right">Links</th>
+                </tr>
+              </thead>
+              <tbody id="internships-tbody">
+                <tr><td colspan="6" class="empty">Loading public feed...</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="panel-footer">
+            <span id="results-count" class="meta-mono">—</span>
+            <span class="meta-mono">Public read-only snapshot · Zero credentials exposed</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-scans" class="hidden">
+        <div class="panel">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Started</th>
+                  <th>Trigger</th>
+                  <th>Status</th>
+                  <th class="right">Fetched</th>
+                  <th class="right">New</th>
+                  <th class="right">Reopened</th>
+                  <th class="right">Alerts</th>
+                  <th class="right">Duration</th>
+                </tr>
+              </thead>
+              <tbody id="scans-tbody">
+                <tr><td colspan="8" class="empty">No scans yet.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-errors" class="hidden">
+        <div class="panel" id="errors-list">
+          <div class="empty">No errors recorded.</div>
+        </div>
+      </section>
+    </main>
+
+    <div id="drawer-backdrop" class="drawer-backdrop hidden">
+      <div class="drawer-scrim" id="drawer-close-scrim"></div>
+      <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+        <div class="drawer-header">
+          <div>
+            <div id="drawer-id" class="meta-mono"></div>
+            <h2 id="drawer-title">Details</h2>
+            <div id="drawer-company" class="drawer-sub"></div>
+          </div>
+          <button id="drawer-close" class="btn-icon" aria-label="Close">×</button>
+        </div>
+        <div id="drawer-body" class="drawer-body"></div>
+      </aside>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

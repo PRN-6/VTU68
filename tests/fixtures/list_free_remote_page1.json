@@ -1,0 +1,551 @@
+{
+  "success": true,
+  "code": "DATA_FOUND",
+  "message": "Data retrieved successfully",
+  "data": [
+    {
+      "id": 21783,
+      "title": "Digital Marketing & SEO Intern",
+      "slug": "12902-digital-marketing-seo-intern",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "3 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "Run SEO, LinkedIn content and lead research for a growing software company serving India, the US, UK and UAE, remotely.",
+      "work_mode": "Remote",
+      "is_job_offer": true,
+      "job_offer_package": "240000",
+      "image": "https://vtuadmin.internyet.in/storage/uploads/internship/featured_1797540543.png",
+      "company": {
+        "name": "COPG Global",
+        "slug": "copg-global",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company/12902/logo_1796161320.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 21782,
+      "title": "Cybersecurity & CTF Intern",
+      "slug": "12902-cybersecurity-ctf-intern",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "3 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "Hands-on web app security testing and CTF challenge creation for the Zero Day Arena platform, remotely.",
+      "work_mode": "Remote",
+      "is_job_offer": true,
+      "job_offer_package": "240000",
+      "image": "https://vtuadmin.internyet.in/storage/uploads/internship/featured_1797540466.png",
+      "company": {
+        "name": "COPG Global",
+        "slug": "copg-global",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company/12902/logo_1796161320.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 21781,
+      "title": "Full-Stack Web Development Intern",
+      "slug": "12902-full-stack-web-development-intern",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "3 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "Build real web apps and dashboards with Next.js, React and Node.js on live client projects, remotely.",
+      "work_mode": "Remote",
+      "is_job_offer": true,
+      "job_offer_package": "240000",
+      "image": "https://vtuadmin.internyet.in/storage/uploads/internship/featured_1797540368.png",
+      "company": {
+        "name": "COPG Global",
+        "slug": "copg-global",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company/12902/logo_1796161320.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 21558,
+      "title": "Cyber Security Intern",
+      "slug": "13402-cyber-security-intern",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "3 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "An Artificial Intelligence Internship focused on exploring, developing, and implementing intelligent solutions using AI and Machine Learning technologies. Gain hands-on experience in model development, data analysis, LLMs, prompt engineerin...",
+      "work_mode": "Remote",
+      "is_job_offer": false,
+      "job_offer_package": "0",
+      "image": "https://vtuadmin.internyet.in/storage/uploads/internship/featured_1797490875.png",
+      "company": {
+        "name": "Four Square Proptech PVT LTD O/P MileVu",
+        "slug": "four-square-proptech-pvt-ltd-op-milevu",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company/13402/logo_1797470104.JPG",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 21557,
+      "title": "Full Stack Developer",
+      "slug": "13402-full-stack-developer",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "3 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "A Full Stack Developer Internship focused on designing, developing, and deploying scalable web applications, covering both frontend and backend development, database management, API integration, and modern development tools. Gain hands-on e...",
+      "work_mode": "Remote",
+      "is_job_offer": false,
+      "job_offer_package": null,
+      "image": "https://vtuadmin.internyet.in/storage/uploads/internship/featured_1797490529.png",
+      "company": {
+        "name": "Four Square Proptech PVT LTD O/P MileVu",
+        "slug": "four-square-proptech-pvt-ltd-op-milevu",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company/13402/logo_1797470104.JPG",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 21515,
+      "title": "AI Engineer Intern",
+      "slug": "12717-ai-engineer-intern",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "6 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "Work on real-world AI/ML projects involving Machine Learning, Deep Learning, Generative AI and intelligent automation.",
+      "work_mode": "Remote",
+      "is_job_offer": false,
+      "job_offer_package": "0",
+      "image": "",
+      "company": {
+        "name": "Clavrit Digital Solutions Pvt Ltd",
+        "slug": "clavrit-digital-solutions-pvt-ltd",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company/logo_1794309931.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 20336,
+      "title": "Robotics Engineer Intern",
+      "slug": "6824-robotics-engineer-intern",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "4 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "Hands-on internship opportunity in robotics involving robot design, development, hardware integration, embedded systems, and testing.",
+      "work_mode": "Remote",
+      "is_job_offer": false,
+      "job_offer_package": "0",
+      "image": "",
+      "company": {
+        "name": "Vanora Robots Pvt Ltd",
+        "slug": "vanora-robots-pvt-ltd",
+        "logo": "",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 19732,
+      "title": "Data Analyst Intern – AI-Powered Data Analytics & Business Intelligence",
+      "slug": "12275-data-analyst-intern-ai-powered-data-analytics-business-intelligence",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "4",
+      "total_positions": null,
+      "deadline": "2026-11-30",
+      "description": "Join Analytics Career Connect as a Data Analyst Intern and gain practical experience working on real-world data analytics projects using Excel, SQL, Python, Power BI, Tableau, and AI tools. Develop industry-relevant skills through hands-on...",
+      "work_mode": "Remote",
+      "is_job_offer": false,
+      "job_offer_package": "0",
+      "image": "",
+      "company": {
+        "name": "Analytics Career Connect",
+        "slug": "analytics-career-connect",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company//logo_1785251123.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": {
+        "name": "Pune"
+      }
+    },
+    {
+      "id": 19248,
+      "title": "Founding Web Experience Engineer Intern",
+      "slug": "12643-founding-web-experience-engineer-intern",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "6 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "Build the digital face of an ambitious cybersecurity advisory company. Own the redesign and rebuild of FRIDRICK CYBER TECH's website, transforming brand strategy into a premium, high-converting digital experience.",
+      "work_mode": "Remote",
+      "is_job_offer": false,
+      "job_offer_package": null,
+      "image": "",
+      "company": {
+        "name": "FRIDRICK CYBER TECH",
+        "slug": "fridrick-cyber-tech",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company/12643/logo_1794642286.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 19188,
+      "title": "Innovation & DevOps Engineer Intern",
+      "slug": "12643-innovation-devops-engineer-intern",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "6 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "Idea to Product",
+      "work_mode": "Remote",
+      "is_job_offer": true,
+      "job_offer_package": "3.0",
+      "image": "",
+      "company": {
+        "name": "FRIDRICK CYBER TECH",
+        "slug": "fridrick-cyber-tech",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company/12643/logo_1794642286.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 19099,
+      "title": "Software Development Intern",
+      "slug": "12637-software-development-intern",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "4",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "Join Zwifty Private Limited to work on software products, web and mobile applications, backend APIs, database integrations, and cloud-based solutions. Contribute to ongoing product development initiatives including VenueEase, Ziva AI, and O...",
+      "work_mode": "Remote",
+      "is_job_offer": false,
+      "job_offer_package": "0",
+      "image": "",
+      "company": {
+        "name": "ZWIFTY PRIVATE LIMITED",
+        "slug": "zwifty-private-limited",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company/logo_1793608373.jpeg",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": {
+        "name": "Bengaluru Urban"
+      }
+    },
+    {
+      "id": 18735,
+      "title": "Stringstack - Forward Deployed AI Assisted Software Engineer - 8th sem online - FREE: (CSR)IRP",
+      "slug": "12007-stringstack-forward-deployed-ai-assisted-software-engineer-8th-sem-online-free-csr-irp",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "3",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "A 3 months structured internship program focusing on Software Development (Python, SQL, DSA, and project-based application development) with professional communication coaching and industry-relevant projects.",
+      "work_mode": "Remote",
+      "is_job_offer": false,
+      "job_offer_package": null,
+      "image": "https://vtuadmin.internyet.in/storage/uploads/internship/featured_1790266621.png",
+      "company": {
+        "name": "StringStack",
+        "slug": "stringstack",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company//logo_1779902850.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 18282,
+      "title": "Product Designer Intern (Enclosures & Aesthetics)",
+      "slug": "12429-product-designer-intern-enclosures-aesthetics",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "6 month",
+      "total_positions": null,
+      "deadline": "2026-12-24",
+      "description": "Worked on designing and developing product enclosures with a focus on aesthetics, functionality, manufacturability, and component integration using CAD tools.",
+      "work_mode": "Remote",
+      "is_job_offer": false,
+      "job_offer_package": null,
+      "image": "",
+      "company": {
+        "name": "Blue Planet Infosolutions India Pvt. Ltd.",
+        "slug": "blue-planet-infosolutions-india-pvt-ltd",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company/logo_1788170637.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 15513,
+      "title": "Intern - UI/UX",
+      "slug": "1442-intern-ui-ux",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "6 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "This remote internship is offered to the students to prove their credibility and get exposure to real-time projects. The shortlisted interns will get a full time employment offer by the end of the internship.",
+      "work_mode": "Remote",
+      "is_job_offer": true,
+      "job_offer_package": "3.75 LPA",
+      "image": "",
+      "company": {
+        "name": "MAIORA IT SERVICES AND CONSULTING PRIVATE LIMITED",
+        "slug": "maiora-it-services-and-consulting-private-limited",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company//logo_1764575700.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 15501,
+      "title": "Intern - QA",
+      "slug": "1442-intern-qa",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "6 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "This remote internship is offered to the students to prove their credibility and get exposure to real-time projects. The shortlisted interns will get a full time employment offer by the end of the internship.",
+      "work_mode": "Remote",
+      "is_job_offer": true,
+      "job_offer_package": "3.75LPA",
+      "image": "",
+      "company": {
+        "name": "MAIORA IT SERVICES AND CONSULTING PRIVATE LIMITED",
+        "slug": "maiora-it-services-and-consulting-private-limited",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company//logo_1764575700.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 15500,
+      "title": "Intern - Python & AI",
+      "slug": "1442-intern-python-ai",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "6 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "This remote internship is offered to the students to prove their credibility and get exposure to real-time projects. The shortlisted interns will get a full time employment offer by the end of the internship.",
+      "work_mode": "Remote",
+      "is_job_offer": true,
+      "job_offer_package": "3.75LPA",
+      "image": "",
+      "company": {
+        "name": "MAIORA IT SERVICES AND CONSULTING PRIVATE LIMITED",
+        "slug": "maiora-it-services-and-consulting-private-limited",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company//logo_1764575700.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    },
+    {
+      "id": 14473,
+      "title": "UI/UX Design Internship",
+      "slug": "6760-ui-ux-design-internship",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "3",
+      "total_positions": null,
+      "deadline": "2026-02-10",
+      "description": "Internship focused on user interface and user experience design for digital applications.",
+      "work_mode": "Remote",
+      "is_job_offer": false,
+      "job_offer_package": "0",
+      "image": "",
+      "company": {
+        "name": "Cynaris Solutions Private Limited",
+        "slug": "cynaris-solutions-private-limited",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company//logo_1767345894.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": {
+        "name": "Bengaluru Urban"
+      }
+    },
+    {
+      "id": 14472,
+      "title": "Full Stack Development",
+      "slug": "6760-full-stack-development",
+      "type": "Free",
+      "fee": null,
+      "stipend": null,
+      "duration": "3 month",
+      "total_positions": null,
+      "deadline": "2026-12-31",
+      "description": "Internship focused on hands-on full stack web application development using modern technologies.",
+      "work_mode": "Remote",
+      "is_job_offer": false,
+      "job_offer_package": null,
+      "image": "",
+      "company": {
+        "name": "Cynaris Solutions Private Limited",
+        "slug": "cynaris-solutions-private-limited",
+        "logo": "https://vtuadmin.internyet.in/storage/uploads/company//logo_1767345894.png",
+        "is_application_enabled": true,
+        "is_under_scrutiny": false,
+        "status": {
+          "value": 2,
+          "label": "Published",
+          "color": "#27AE60"
+        }
+      },
+      "city": null
+    }
+  ],
+  "errors": [],
+  "meta": {
+    "version": "v2",
+    "server_time": "2026-12-21T13:59:16+00:00",
+    "pagination": {
+      "current_page": 1,
+      "last_page": 6,
+      "per_page": 18,
+      "total": 105,
+      "has_more": true
+    },
+    "links": {
+      "next": "https://vtuapi.internyet.in/api/v2/internships?page=2",
+      "prev": null
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "success": true,
+  "code": "DATA_FOUND",
+  "message": "Data retrieved successfully",
+  "data": {
+    "id": 19248,
+    "title": "Founding Web Experience Engineer Intern",
+    "slug": "12643-founding-web-experience-engineer-intern",
+    "type": "Free",
+    "fee": null,
+    "stipend": null,
+    "duration": "6 month",
+    "total_positions": null,
+    "deadline": "2026-12-31",
+    "description": "Build the digital face of an ambitious cybersecurity advisory company. Own the redesign and rebuild of FRIDRICK CYBER TECH's website, transforming brand strategy into a premium, high-converting digital experience.",
+    "content": "<p>We are looking for a creative, ambitious, and technically strong developer who wants to build something meaningful.</p><p>FRIDRICK CYBER TECH is rebuilding its digital identity, and we are looking for someone who wants to take ownership of that transformation.</p><p>This is not another internship where you spend two months fixing minor bugs or building repetitive pages.</p><p>You will work directly with the Founder &amp; CEO to redesign and rebuild our entire company website based on our brand strategy, positioning, and business vision.</p><p>Your mission is to turn our brand into a compelling digital experience that communicates who we are, what makes us different, and why businesses should trust us.</p><p>You will work across website architecture, UI/UX, frontend development, responsive design, performance, SEO fundamentals, and conversion-focused experiences.</p><p>**What makes this opportunity different?**</p><ul><li>Own a real company-wide website transformation.</li><li>Work directly with the founder and influence important design and technology decisions.</li><li>Build a production-ready website that represents a growing cybersecurity advisory brand.</li><li>Take responsibility for your work from concept to deployment.</li><li>Build a portfolio project with real business impact.</li></ul><p>**Who should apply?**</p><p>Someone who takes initiative, thinks beyond instructions, has strong design sensibilities, understands modern web experiences, and enjoys solving problems independently.</p><p>We value ownership, curiosity, execution, and attention to detail more than certificates.</p><p>**Duration:** 2 months</p><p>**Engagement:** Project-based internship</p><p>**Location:** Bengaluru / Remote, subject to agreement</p><p>If you want to build something that people will actually use, experience, and remember, this opportunity is for you.</p>",
+    "work_mode": "Remote",
+    "is_job_offer": false,
+    "job_offer_package": null,
+    "address": null,
+    "pincode": null,
+    "image": "",
+    "is_closed_or_removed": false,
+    "country": null,
+    "state": null,
+    "city": null,
+    "company": {
+      "name": "FRIDRICK CYBER TECH",
+      "slug": "fridrick-cyber-tech",
+      "website_url": "https://fridrickcybertech.com",
+      "year_established": 2025,
+      "logo": "https://vtuadmin.internyet.in/storage/uploads/company/12643/logo_1794642286.png",
+      "is_application_enabled": true,
+      "is_under_scrutiny": false,
+      "status": {
+        "value": 2,
+        "label": "Published",
+        "color": "#27AE60"
+      },
+      "address": "No.78/79 (Old no. 65/A), 30th cross, Byrasandra, Jayanagar, Bengaluru, 560011, Karnataka",
+      "pincode": 560011,
+      "city": "Bengaluru Urban",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "apply_locations": [
+      {
+        "id": 0,
+        "name": "Head Office",
+        "is_head_office": true,
+        "address": "No.78/79 (Old no. 65/A), 30th cross, Byrasandra, Jayanagar, Bengaluru, 560011, Karnataka",
+        "city": "Bengaluru Urban",
+        "state": "Karnataka",
+        "pincode": "560011",
+        "google_map_url": "https://maps.app.goo.gl/mcYn8kqgmRfrQa3GA"
+      }
+    ],
+    "skills": [
+      "Java Script",
+      "HTML",
+      "CSS",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "SEO",
+      "Figma",
+      "Canva",
+      "Sales & Marketing",
+      "AI",
+      "Generative ai"
+    ],
+    "tags": [
+      "FrontEndDevelopment"
+    ],
+    "categories": [
+      "Software"
+    ],
+    "is_application_enabled": true
+  },
+  "errors": [],
+  "meta": {
+    "version": "v2",
+    "server_time": "2026-12-21T13:59:19+00:00"
+  }
+}
